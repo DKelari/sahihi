@@ -359,9 +359,9 @@ p:last-child {
 .hero-copy {
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  justify-content: flex-start;
   width: 100%;
-  padding: 72px 56px 72px max(24px, calc((100vw - var(--max)) / 2));
+  padding: 36px 56px 56px max(24px, calc((100vw - var(--max)) / 2));
 }
 
 .hero h1 span {
@@ -379,7 +379,7 @@ p:last-child {
 }
 
 .hero .lead {
-  margin-top: 28px;
+  margin-top: 20px;
 }
 
 .hero-actions,
@@ -524,8 +524,8 @@ p:last-child {
 .page-hero-grid {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(280px, 0.92fr);
-  gap: 48px;
-  align-items: end;
+  gap: 40px;
+  align-items: start;
 }
 
 .page-hero figure,
@@ -745,7 +745,7 @@ p:last-child {
 }
 
 .page-hero {
-  padding: 84px 0 52px;
+  padding: 36px 0 44px;
   border-bottom: 1px solid var(--line);
 }
 
@@ -754,7 +754,7 @@ p:last-child {
 }
 
 .page-hero .lead {
-  margin-top: 22px;
+  margin-top: 16px;
 }
 
 .prose {
@@ -1233,7 +1233,12 @@ body:has(#enquiry-form) .whatsapp-float {
   }
 
   .hero-copy {
-    padding: 56px 24px 28px;
+    padding: 28px 24px 24px;
+  }
+
+  .section-head {
+    gap: 16px;
+    margin-bottom: 28px;
   }
 
   .hero-panel {
@@ -1349,10 +1354,14 @@ body:has(#enquiry-form) .whatsapp-float {
 
   .section,
   .quote-band,
-  .page-hero,
   .cta-band {
-    padding-top: 68px;
-    padding-bottom: 68px;
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .page-hero {
+    padding-top: 28px;
+    padding-bottom: 36px;
   }
 
   .section-tight {
