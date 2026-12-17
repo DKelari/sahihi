@@ -17,14 +17,18 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Outfit:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/styles.css?v=13" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="index.html" aria-label="Sahihi Fashion House home">
-          <img class="brand-logo" src="assets/logo-mark.jpg" width="500" height="500" alt="Sahihi Fashion House" />
+          <img class="brand-logo" src="assets/logo-mark.jpg" width="500" height="500" alt="" />
+          <span class="brand-text">
+            <span class="brand-name">Sahihi</span>
+            <span class="brand-sub">Fashion House</span>
+          </span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="visually-hidden">Menu</span>
@@ -36,6 +40,7 @@
           <a href="services.html">Services</a>
           <a href="approach.html" aria-current="page">Approach</a>
           <a href="contact.html">Contact</a>
+          <a class="nav-whatsapp" href="https://wa.me/254717363740" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="nav-cta" href="contact.html">Enquire</a>
         </nav>
       </div>
@@ -43,13 +48,18 @@
 
     <main id="main">
       <section class="page-hero">
-        <div class="wrap">
-          <p class="eyebrow">03 / Strategic direction</p>
-          <h1>Brand direction</h1>
-          <p class="lead">
-            The house combines thoughtful design, careful fabric selection and
-            attention to garment construction.
-          </p>
+        <div class="wrap page-hero-grid">
+          <div>
+            <p class="eyebrow">03 / Strategic direction</p>
+            <h1>Brand direction</h1>
+            <p class="lead">
+              The house combines thoughtful design, careful fabric selection and
+              attention to garment construction.
+            </p>
+          </div>
+          <figure>
+            <img class="crop-peplum" src="assets/looks/peplum-back.jpg?v=3" width="1024" height="594" alt="Back view of a patterned peplum and skirt, showing cut and finish" />
+          </figure>
         </div>
       </section>
 
@@ -70,9 +80,14 @@
             </p>
           </div>
         </div>
+        <div class="wrap story-frame">
+          <figure class="story-photo">
+            <img class="crop-away" src="assets/looks/walking-away.jpg?v=3" width="1024" height="594" alt="A finished look presented to the audience, showing silhouette and movement" loading="lazy" />
+          </figure>
+        </div>
       </section>
 
-      <section class="section" style="padding-top: 0">
+      <section class="section section-tight">
         <div class="wrap">
           <div class="section-head">
             <div>
@@ -115,7 +130,7 @@
         </div>
       </section>
 
-      <section class="section" style="padding-top: 0">
+      <section class="section">
         <div class="wrap split">
           <div>
             <p class="eyebrow">Responsible fashion</p>
@@ -144,10 +159,15 @@
     <footer class="site-footer">
       <div class="wrap">
         <div class="footer-grid">
-          <div>
+          <div class="footer-brand">
             <a class="brand" href="index.html" aria-label="Sahihi Fashion House home">
-              <img class="footer-logo" src="assets/logo.jpg" width="621" height="1024" alt="Sahihi Fashion House" />
+              <img class="brand-logo" src="assets/logo-mark.jpg" width="500" height="500" alt="" />
+              <span class="brand-text">
+                <span class="brand-name">Sahihi</span>
+                <span class="brand-sub">Fashion House</span>
+              </span>
             </a>
+            <p class="footer-note">Contemporary fashion for individuality, cultural identity and refined personal style.</p>
           </div>
           <div>
             <span class="footer-label">Visit</span>
@@ -161,6 +181,7 @@
           <div>
             <span class="footer-label">Contact</span>
             <div class="footer-links">
+              <a href="https://wa.me/254717363740" target="_blank" rel="noopener noreferrer">WhatsApp +254 717 363740</a>
               <a href="mailto:contact@sahihifh.com">contact@sahihifh.com</a>
               <a href="https://web.sahihifh.com">web.sahihifh.com</a>
             </div>
@@ -172,6 +193,11 @@
         </div>
       </div>
     </footer>
-    <script src="js/main.js"></script>
+    <a class="whatsapp-float" href="https://wa.me/254717363740" target="_blank" rel="noopener noreferrer" aria-label="Message Sahihi Fashion House on WhatsApp at +254 717 363740">
+      <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 3.1A8.86 8.86 0 0 0 3.2 11.9c0 1.56.41 3.08 1.18 4.42L3 21l4.82-1.26A8.9 8.9 0 0 0 12.04 20.8 8.86 8.86 0 0 0 20.9 12 8.86 8.86 0 0 0 12.04 3.1Zm0 16.1c-1.4 0-2.76-.37-3.95-1.08l-.28-.17-2.86.75.76-2.79-.18-.29a7.25 7.25 0 0 1-1.12-3.86 7.28 7.28 0 0 1 7.28-7.26 7.27 7.27 0 0 1 7.27 7.26 7.28 7.28 0 0 1-7.27 7.28Zm4-5.44c-.22-.11-1.28-.63-1.48-.7-.2-.08-.34-.11-.49.11-.14.22-.56.7-.69.84-.13.14-.25.16-.47.05-.22-.11-.92-.34-1.75-1.08-.65-.58-1.08-1.29-1.21-1.51-.13-.22-.01-.34.1-.45.1-.1.22-.25.33-.38.11-.13.14-.22.22-.36.07-.15.04-.27-.02-.38-.05-.11-.49-1.18-.67-1.61-.18-.43-.36-.37-.49-.38h-.42c-.14 0-.38.05-.58.27-.2.22-.76.74-.76 1.81s.78 2.1.89 2.24c.11.15 1.53 2.34 3.71 3.28.52.22.92.36 1.24.46.52.16.99.14 1.36.08.42-.06 1.28-.52 1.46-1.03.18-.5.18-.94.13-1.03-.05-.09-.2-.14-.42-.25Z"/></svg>
+      <span>WhatsApp</span>
+      <strong>+254 717 363740</strong>
+    </a>
+    <script src="js/main.js?v=3"></script>
   </body>
 </html>
