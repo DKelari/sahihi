@@ -345,6 +345,7 @@ p:last-child {
   grid-template-columns: 1.08fr 0.92fr;
   min-height: calc(100svh - var(--header));
   border-bottom: 1px solid var(--line);
+  overflow: clip;
 }
 
 .hero > *,
@@ -644,6 +645,7 @@ p:last-child {
 .service-num {
   font-family: var(--serif);
   font-size: 1.7rem;
+  font-variant-numeric: lining-nums;
   line-height: 1;
   color: var(--copper);
 }
@@ -747,6 +749,7 @@ p:last-child {
 .page-hero {
   padding: 36px 0 44px;
   border-bottom: 1px solid var(--line);
+  overflow: clip;
 }
 
 .page-hero h1 {
@@ -1475,12 +1478,10 @@ html.motion .reveal.is-in {
 
 @keyframes frame-in {
   from {
-    opacity: 0.72;
-    transform: scale(1.03);
+    opacity: 0;
   }
   to {
     opacity: 1;
-    transform: none;
   }
 }
 
